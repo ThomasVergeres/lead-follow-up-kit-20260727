@@ -1,0 +1,2 @@
+lead_id,received_at,customer_name,contact_channel,request_summary,stage,last_contact_at,next_action_at,next_action,attempts,owner,outcome,notes
+example-001,2026-07-27,Example Customer,email,Replace with a real inquiry,New,,,,0,,,
